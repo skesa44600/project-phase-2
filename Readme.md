@@ -25,5 +25,3 @@ To run the emergency dispatch simulation:
     python healthcare_logistics.py
     ```
 
-    On Linux or macOS, `python3` may be required instead of `python`.
-
